@@ -1,0 +1,16 @@
+_id: 50158480-0457-11f2-8e55-fb843e242d94
+_parent: 'https://blog.lslabs.dev/posts/ttg_performance'
+name: Junwei
+email: support@videoenhancer.app
+message: >-
+  Nice breakdown of profiling Terraced Terrain Generator mesh updates in Unity.
+  One practical quirk when recording flyover showcase clips of stepped
+  procedural terrain for OpenUPM or GitHub READMEs is how dense terrace contour
+  edges shimmer under standard screen-capture bitrates; capturing at `CRF 23
+  -movflags +faststart` (or running a temporal multi-frame pass on lower-res
+  captures rather than spatial sharpening) keeps contour silhouettes clean
+  without aliasing halos. (Disclosure: I work on VideoEnhancer — our browser
+  [temporal video upscaler](https://videoenhancer.app/video-upscaler) & free CRF
+  23 compressor handle short showcase clips).
+replying_to: ''
+date: '2026-12-30T13:45:45.689Z'
